@@ -18,7 +18,7 @@ const experiences = [
     },
     {
     company: "HDBank AMC",
-    position: "Full-stack Developer & Data Analyst (Internship)",
+    position: "Python Developer Intern",
     time: "April 2025 - Aug 2025",
     description: [
         "Developed a fund certificate management system on Odoo with custom modules and Python REST API integrations.",
