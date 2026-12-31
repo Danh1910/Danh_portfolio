@@ -5,15 +5,14 @@ import Section from "./ui/Section";
 const experiences = [
     {
     company: "POD E-commerce Company",
-    position: "Full-stack Developer — Backend & Automation",
+    position: "Software Developer — Backend & Automation",
     time: "Oct 2025 - Present",
     description: [
         "Core developer of the PHP/MySQL back office that runs orders, design and fulfillment across 5 sales channels: Amazon, TikTok Shop, Shopify, Etsy and Walmart.",
         "Automated order-to-designer assignment — replacing a manual task that took someone all day, 9 AM to 6 PM.",
         "Built an automated design pipeline that has processed 30,000+ personalized orders, ~65% with no manual work, and added LLM steps for the cases fixed rules could not solve.",
         "Redesigned the prompts behind an AI vision check for print designs, based on 2,587 human-reviewed orders, with structured output and pass/fail decided in code.",
-        "Led development of a TikTok Shop fulfillment system, from first spec to live customer deliveries, and a shipping-label service with a REST API for an external logistics partner.",
-        "Delivered a seller billing platform (Laravel, Filament) with AI-assisted development (Claude Code) — empty repo to production in about a week, 190 tests and PHPStan level 5.",
+        "Main developer of a TikTok Shop fulfillment system, from first spec to live customer deliveries, and a shipping-label service with a REST API for an external logistics partner.",
         "Developed a Chrome MV3 extension that cut sellers' 1–2 hours of daily customization work down to one click, driven by a server-side job queue."
     ]
     },

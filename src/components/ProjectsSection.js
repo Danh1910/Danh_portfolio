@@ -5,44 +5,29 @@ import Section from "./ui/Section";
 import { Reveal } from "./ui/motion";
 
 const featuredProject = {
-  title: "Seller Billing Platform & Website",
-  description: "An internal platform for managing and billing the company's sellers, plus the public company website — designed and delivered in about a week with AI-assisted development (Claude Code). I owned the system design, database schema, invoice lifecycle rules and Laravel Cloud setup, and reviewed every change before it shipped. Public website (VI / EN), seller portal with invoice history, and an admin panel for subscriptions — 3 surfaces, 1 codebase.",
-  technologies: ["PHP 8.5", "Laravel 13", "Filament", "Tailwind v4", "Alpine.js", "MySQL 8.4", "Docker", "Laravel Cloud", "Resend", "Claude Code"],
+  title: "AI-Assisted Design Pipeline",
+  description: "Every personalized order needs its own print file: read what the customer asked for, open the right Photoshop template, swap text and photos, export and check. I built the pipeline that does this automatically, then added LLM steps for the cases fixed rules could not solve — a listing that renamed its form fields, or a product with several templates.",
+  technologies: ["Python", "Flask", "Redis / RQ", "Claude API", "OpenAI API", "Photoshop scripting", "PHP", "MySQL"],
   badge: "Live in production",
   highlights: [
-    { label: "role", value: "Design & delivery" },
-    { label: "repo → production", value: "~1 week" },
-    { label: "tests", value: "190 passing" },
-    { label: "static analysis", value: "PHPStan L5" },
+    { label: "orders processed", value: "30,000+" },
+    { label: "no manual work", value: "~65%" },
+    { label: "reviewed field matches", value: "122 of 124 correct" },
+    { label: "cost per LLM call", value: "~$0.0002" },
   ],
   points: [
-    "Issued invoices are locked; every status change recorded",
-    "PDF invoices emailed via Resend from an idempotent queue",
-    "Per-seller data isolation, click-wrap ToS with time & IP",
-    "Login throttling, activity & email logs",
-    "Isolated demo & prod databases, branch-based auto-deploys",
-    "Custom domain with SPF / DKIM, runbooks & code-reading guide",
+    "Separate render and upload queues, so a slow upload never blocks Photoshop",
+    "Face detection, background removal and AI upscaling for customer photos",
+    "LLM answers limited to valid options, and the model can say it is not sure",
+    "Dry-run mode and accuracy logs against human-approved orders",
+    "Mandatory human review, cached answers, Claude / OpenAI failover",
+    "AI vision check with prompts redesigned from 2,587 human-reviewed orders",
   ],
 };
 
 const caseStudies = [
 {
   index: "02",
-  eyebrow: "AI · Automation",
-  title: "AI-Assisted Design Pipeline",
-  metric: { value: "30,000+ orders", label: "processed, ~65% completed with no manual work" },
-  problem: "Every personalized order needs its own print file: read what the customer asked for, open the right Photoshop template, swap text and photos, export and check. Fixed rules handled most orders, but broke whenever a listing renamed its form fields or a product had several templates.",
-  built: [
-    "A rendering pipeline that turns order data into print files: Flask + Redis/RQ workers driving Photoshop, with face detection, background removal and AI upscaling for customer photos.",
-    "LLM steps only where rules fail: matching renamed form fields and choosing the right template. Rules and past approved orders come first, answers are limited to valid options, and the model can say it is not sure.",
-    "Safeguards around the model: dry-run mode, accuracy logs against human-approved orders, mandatory human review, cached answers and Claude / OpenAI failover.",
-    "New prompts for an AI vision check that compares each print design with the customer's request — designed from 2,587 human-reviewed orders, with structured JSON output and pass/fail decided in code.",
-  ],
-  result: "In the latest production log, 98% of human-reviewed field matches were correct, at about $0.0002 per call.",
-  stack: ["Python", "Flask", "Redis / RQ", "Claude API", "OpenAI API", "Photoshop scripting", "PHP", "MySQL"],
-},
-{
-  index: "03",
   eyebrow: "Fulfillment · Partner API",
   title: "TikTok Shop Fulfillment & Label Service",
   metric: { value: "Spec → live", label: "one flow from new order to customer delivery" },
@@ -56,7 +41,7 @@ const caseStudies = [
   stack: ["PHP", "MySQL", "REST API", "CRON", "Google Sheets API", "Google Drive API"],
 },
 {
-  index: "04",
+  index: "03",
   eyebrow: "Back office · Integrations",
   title: "Order Assignment & Supplier Integrations",
   metric: { value: "~9h/day → 0", label: "of manual designer assignment" },
@@ -70,7 +55,7 @@ const caseStudies = [
   stack: ["PHP", "MySQL", "REST API", "Webhooks", "Shopify GraphQL", "Google Sheets API", "CRON", "Docker"],
 },
 {
-  index: "05",
+  index: "04",
   eyebrow: "Automation",
   title: "Seller-Dashboard Automation",
   metric: { value: "1–2h → 1 click", label: "sellers' daily customization work" },
@@ -94,6 +79,17 @@ function ProjectsSection() {
           <CaseStudy key={study.title} {...study} />
         ))}
       </div>
+
+      <Reveal>
+        <div className="mt-6 rounded-xl border border-white/10 bg-surface p-5">
+          <p className="font-mono text-xs uppercase tracking-wider text-gray-500">First end-to-end deployment</p>
+          <p className="mt-2 text-sm leading-relaxed text-gray-400">
+            <span className="font-semibold text-gray-200">Seller billing app (Laravel, Filament)</span> — a small, short-lived
+            company project, and the first time I set up everything myself: hosting, domain, SPF / DKIM email, separate demo and
+            production databases, and auto-deploys.
+          </p>
+        </div>
+      </Reveal>
 
       <Reveal>
         <p className="mt-8 text-sm text-gray-500">

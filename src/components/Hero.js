@@ -5,7 +5,7 @@ import { CV_URL, EMAIL, GITHUB, LINKEDIN } from "./links";
 const IMPACT = [
   { value: "~9h/day → 0", label: "manual order-to-designer assignment, fully automated" },
   { value: "1–2h → 1 click", label: "sellers' daily customization work, automated" },
-  { value: "~1 week", label: "empty repo → production, AI-assisted delivery" },
+  { value: "5 channels", label: "Amazon, TikTok Shop, Shopify, Etsy and Walmart in one back office" },
   { value: "30,000+ orders", label: "processed by an AI-assisted design pipeline" },
 ];
 
@@ -14,7 +14,7 @@ const PROFILE = [
   { key: "role", value: "Full-stack Developer — Backend & Automation" },
   { key: "based_in", value: "Ho Chi Minh City, Vietnam" },
   { key: "focus", value: "back offices · APIs · automation for POD" },
-  { key: "stack", value: "[php, laravel, mysql, python, javascript]", raw: true },
+  { key: "stack", value: "[python, php, mysql, javascript, llm apis]", raw: true },
 ];
 
 const SOCIALS = [
@@ -78,7 +78,7 @@ function Hero() {
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-gray-300">
             1+ year building back offices, marketplace integrations and automation for POD e-commerce — in{" "}
-            <strong className="font-semibold text-white">PHP / Laravel, MySQL, Python and JavaScript</strong>. I look
+            <strong className="font-semibold text-white">Python, PHP, MySQL and JavaScript</strong>. I look
             for the manual, repeated task and turn it into a tool nobody has to think about again.
           </p>
 

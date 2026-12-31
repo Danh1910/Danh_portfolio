@@ -2,13 +2,13 @@ import React from "react";
 import { motion } from "motion/react";
 import { Reveal } from "./ui/motion";
 
-const LIFECYCLE = ["Draft", "Sent", "Pending verification", "Paid"];
+const FLOW = ["Order in", "Match fields", "Pick template", "Render", "Human review"];
 
-// Các bước hóa đơn sáng lần lượt khi cuộn tới
-function InvoiceLifecycle() {
+// Các bước xử lý một đơn, sáng lần lượt khi cuộn tới
+function OrderFlow() {
   return (
     <div className="mt-8">
-      <p className="mb-4 font-mono text-xs text-gray-500">{"// invoice lifecycle"}</p>
+      <p className="mb-4 font-mono text-xs text-gray-500">{"// order to print file"}</p>
       <motion.ol
         className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-0"
         initial="hidden"
@@ -16,7 +16,7 @@ function InvoiceLifecycle() {
         viewport={{ once: true, amount: 0.8 }}
         variants={{ hidden: {}, show: { transition: { staggerChildren: 0.3, delayChildren: 0.2 } } }}
       >
-        {LIFECYCLE.map((step, i) => (
+        {FLOW.map((step, i) => (
           <React.Fragment key={step}>
             {i > 0 && (
               <motion.li
@@ -27,7 +27,7 @@ function InvoiceLifecycle() {
             )}
             <motion.li
               className={`w-fit whitespace-nowrap rounded-full border px-3 py-1.5 text-sm ${
-                i === LIFECYCLE.length - 1
+                i === FLOW.length - 1
                   ? "border-emerald-400/60 bg-emerald-400/10 text-emerald-300"
                   : "border-accent-400/50 bg-accent-500/10 text-accent-200"
               }`}
@@ -39,8 +39,7 @@ function InvoiceLifecycle() {
         ))}
       </motion.ol>
       <p className="mt-3 text-xs text-gray-500">
-        Side states: <span className="text-red-300">Rejected</span> ·{" "}
-        <span className="text-gray-300">Void</span> — always with a reason, never deleted.
+        Rules and past approved orders run first; an LLM is called only when they cannot decide.
       </p>
     </div>
   );
@@ -57,7 +56,7 @@ function FeaturedProject({ title, description, technologies, badge, highlights, 
 
         <div className="relative">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="font-mono text-xs text-accent-300">01 · Featured · Billing platform</span>
+            <span className="font-mono text-xs text-accent-300">01 · Featured · AI & automation</span>
             {badge ? (
               <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
                 <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
@@ -87,7 +86,7 @@ function FeaturedProject({ title, description, technologies, badge, highlights, 
             ))}
           </ul>
 
-          <InvoiceLifecycle />
+          <OrderFlow />
 
           <div className="mt-8 flex flex-wrap gap-2">
             {technologies.map((tech) => (
