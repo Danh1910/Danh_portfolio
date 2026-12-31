@@ -8,12 +8,12 @@ const experiences = [
     position: "Full-stack Developer — Backend & Automation",
     time: "Oct 2025 - Present",
     description: [
-        "Maintain and extend a large PHP/MySQL back office covering orders, customers, designs, product customization and fulfillment across several marketplaces.",
-        "Built an auto-assignment pipeline that routes every new order to the right designer and reviewer every 30 minutes — replacing a manual task that took someone all day, 9 AM to 6 PM.",
-        "Build marketplace & supplier integrations (REST APIs, Shopify GraphQL, fulfillment webhooks) and a database-driven CRON scheduler for SLA, ship-by and tracking alerts.",
-        "Own the full slice: database design & stored procedures → business logic → admin dashboards and BI reporting (orders, earnings, advertising, designer KPIs).",
-        "Automate repetitive work with a Chrome MV3 seller-dashboard extension that cut sellers' 1–2 hours of daily customization work down to one click, a Flask + Redis/RQ design rendering pipeline driving Photoshop & Illustrator, and Python bulk data-entry tools.",
-        "Designed and delivered an internal seller billing platform (Laravel, Filament) with AI-assisted development (Claude Code) — owned system design, database schema, invoice lifecycle rules and Laravel Cloud deployment; empty repo to production in about a week, 190 tests and PHPStan level 5."
+        "Core developer of the PHP/MySQL back office that runs orders, design and fulfillment across 5 sales channels: Amazon, TikTok Shop, Shopify, Etsy and Walmart.",
+        "Automated order-to-designer assignment — replacing a manual task that took someone all day, 9 AM to 6 PM.",
+        "Redesigned the prompts behind an AI vision check for print designs, based on 2,587 human-reviewed orders, with structured output and pass/fail decided in code.",
+        "Led development of a TikTok Shop fulfillment system, from first spec to live customer deliveries, and a shipping-label service with a REST API for an external logistics partner.",
+        "Delivered a seller billing platform (Laravel, Filament) with AI-assisted development (Claude Code) — empty repo to production in about a week, 190 tests and PHPStan level 5.",
+        "Developed a Chrome MV3 extension that cut sellers' 1–2 hours of daily customization work down to one click, driven by a server-side job queue."
     ]
     },
     {
@@ -21,12 +21,8 @@ const experiences = [
     position: "Full-stack Developer & Data Analyst (Internship)",
     time: "April 2025 - Aug 2025",
     description: [
-        "Developed a fund certificate management system on the Odoo platform by customizing modules and integrating REST APIs using Python.",
-        "Supported deployment, configuration, and enhancement of ERP features to meet data management and business process requirements.",
-        "Contributed to an internal project on asset data processing, ensuring stable Odoo operation and effective integration with other applications.",
-        "Assisted in collecting, cleaning, and processing real estate data using Python and Excel to support analysis and decision-making.",
-        "Built scripts to compare raw data with percentage-based reference tables, optimizing data entry and reporting processes.",
-        "Created data visualizations and supported business teams in analyzing trends and providing recommendations to improve efficiency."
+        "Developed a fund certificate management system on Odoo with custom modules and Python REST API integrations.",
+        "Built an API to auto-fill missing asset coordinates, reducing incomplete location data from 90% to 10%."
     ]
     },
 
