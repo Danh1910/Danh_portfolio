@@ -8,6 +8,7 @@ const STACK = [
   { group: "frontend", items: ["JavaScript", "jQuery", "Tailwind", "Bootstrap", "React", "HTML", "CSS"] },
   { group: "data & queues", items: ["MySQL", "Redis / RQ", "SQLite"] },
   { group: "integrations", items: ["REST APIs", "Webhooks", "Shopify GraphQL", "CRON", "Chrome MV3"] },
+  { group: "ai", items: ["Claude API", "OpenAI API", "Claude Code", "Codex"] },
   { group: "devops", items: ["Docker", "Nginx", "Git", "GitHub", "GitLab", "Laravel Cloud"] },
   { group: "tools", items: ["Postman", "Photoshop", "Figma"] },
 ];
