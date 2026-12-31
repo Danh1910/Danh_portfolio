@@ -31,7 +31,7 @@ const caseStudies = [
   eyebrow: "Fulfillment · Inventory",
   title: "TikTok Shop Fulfillment System",
   metric: { value: "Spec → live", label: "one flow from new order to customer delivery" },
-  problem: "The company was opening a new business line on TikTok Shop that holds its own stock. The existing back office was built for print-on-demand and had no purchasing, warehouse, stock or shipping workflow.",
+  problem: "The company was opening a new business line on TikTok Shop: products are bought in, received at a warehouse and shipped to customers. The existing back office was built for print-on-demand and had no purchasing, warehouse, stock or shipping workflow.",
   built: [
     "The full order flow: purchasing, warehouse receiving, stock and shipping, with ship-by deadlines visible at every step.",
     "A stock ledger that records every movement, reconciled against the warehouse's own numbers on a schedule.",
