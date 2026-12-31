@@ -12,7 +12,7 @@ const experiences = [
         "Automated order-to-designer assignment — replacing a manual task that took someone all day, 9 AM to 6 PM.",
         "Built an automated design pipeline that has processed 30,000+ personalized orders, ~65% with no manual work, and added LLM steps for the cases fixed rules could not solve.",
         "Redesigned the prompts behind an AI vision check for print designs, based on 2,587 human-reviewed orders, with structured output and pass/fail decided in code.",
-        "Main developer of a TikTok Shop fulfillment system, from first spec to live customer deliveries, and a shipping-label service with a REST API for an external logistics partner.",
+        "Main developer of a TikTok Shop fulfillment system, from first spec to live customer deliveries.",
         "Developed a Chrome MV3 extension that cut sellers' 1–2 hours of daily customization work down to one click, driven by a server-side job queue."
     ]
     },

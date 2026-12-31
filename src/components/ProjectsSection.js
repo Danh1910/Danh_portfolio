@@ -28,17 +28,17 @@ const featuredProject = {
 const caseStudies = [
 {
   index: "02",
-  eyebrow: "Fulfillment · Partner API",
-  title: "TikTok Shop Fulfillment & Label Service",
+  eyebrow: "Fulfillment · Inventory",
+  title: "TikTok Shop Fulfillment System",
   metric: { value: "Spec → live", label: "one flow from new order to customer delivery" },
-  problem: "The company was opening a new business line on TikTok Shop: buy the product, receive it at a US warehouse, relabel it and ship it on time. The existing back office was built for print-on-demand and had no purchasing, stock or label workflow.",
+  problem: "The company was opening a new business line on TikTok Shop that holds its own stock. The existing back office was built for print-on-demand and had no purchasing, warehouse, stock or shipping workflow.",
   built: [
-    "The full order flow: purchase queue, warehouse receiving, shipping labels and outbound orders, with ship-by deadlines visible at every step.",
-    "A stock ledger reconciled against the warehouse's own numbers, plus restocking suggestions based on recent sales velocity.",
-    "A shipping-label service for an external logistics partner: REST API with hashed keys and a separate test environment, an operations dashboard and per-order revenue reporting.",
+    "The full order flow: purchasing, warehouse receiving, stock and shipping, with ship-by deadlines visible at every step.",
+    "A stock ledger that records every movement, reconciled against the warehouse's own numbers on a schedule.",
+    "Restocking suggestions based on recent sales velocity, with a warning to stop buying when sales slow down.",
   ],
-  result: "The new business line runs in production inside the same back office, and the label workflow also serves an outside partner through its own API.",
-  stack: ["PHP", "MySQL", "REST API", "CRON", "Google Sheets API", "Google Drive API"],
+  result: "The new business line runs in production inside the same back office, from new order to customer delivery.",
+  stack: ["PHP", "MySQL", "REST API", "CRON"],
 },
 {
   index: "03",
@@ -62,7 +62,7 @@ const caseStudies = [
   problem: "Sellers spent 1–2 hours every day on repetitive customization work inside marketplace seller dashboards.",
   built: [
     "A Chrome Manifest V3 extension that works inside seller dashboards: syncs orders, fills tracking and pulls reports.",
-    "A server-driven job queue with per-account schedules, acknowledgement and retry, so work no longer depends on timers inside each browser.",
+    "A server-driven job queue with configurable schedules, acknowledgement and retry, so work no longer depends on timers inside each browser.",
     "A circuit breaker that stops a job automatically after repeated login or verification failures.",
   ],
   result: "The 1–2 hours of daily customization work now takes a single click, and scheduled jobs are managed from one place.",
